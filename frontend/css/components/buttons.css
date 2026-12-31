@@ -1,0 +1,35 @@
+.primary-btn {
+  border: 0;
+  background: var(--rose-dark);
+  color: white;
+  border-radius: 100px;
+  padding: 16px 29px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  font-weight: 700;
+  box-shadow: 0 10px 24px #9446552c;
+  transition:
+    transform 0.2s,
+    background 0.2s;
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px);
+  background: #773744;
+}
+
+.primary-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.text-btn {
+  padding: 6px;
+  border: 0;
+  background: transparent;
+  color: var(--rose-dark);
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}

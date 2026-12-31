@@ -1,0 +1,6 @@
+node_modules/
+.env
+
+# Guest responses are private: never commit them
+backend/data/*
+!backend/data/.gitkeep

@@ -1,0 +1,85 @@
+.invitation {
+  display: none;
+}
+
+.invitation.visible {
+  display: block;
+  animation: appear 0.8s both;
+}
+
+.section {
+  padding: 105px 24px;
+  position: relative;
+}
+
+.section-inner {
+  width: min(100%, 960px);
+  margin: auto;
+}
+
+.section h2 {
+  font: 500 clamp(2.4rem, 6vw, 4.1rem)/1.12 "Playfair Display", serif;
+  margin: 14px 0 20px;
+}
+
+.story-copy {
+  max-width: 650px;
+  margin: 0 auto;
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 1rem;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin: 30px auto;
+  animation: soft-glow 4s ease-in-out infinite;
+  color: #bd6283;
+}
+
+.divider:before,
+.divider:after {
+  content: "";
+  height: 1px;
+  width: 56px;
+  background: var(--line);
+}
+
+.reveal-ready > * {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 0.8s,
+    transform 0.8s;
+}
+
+.reveal-ready.is-visible > * {
+  opacity: 1;
+  transform: none;
+}
+
+.section.reveal-ready > * {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 0.8s,
+    transform 0.8s;
+}
+
+.section.is-visible > * {
+  opacity: 1;
+  transform: none;
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding: 78px 22px;
+  }
+
+  .story-copy {
+    font-size: 0.94rem;
+  }
+}

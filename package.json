@@ -1,0 +1,12 @@
+{
+  "name": "reva-sweet-17-invitation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.9" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env backend/server.js",
+    "dev": "node --watch --env-file-if-exists=.env backend/server.js",
+    "test": "node --test \"backend/tests/*.test.js\""
+  }
+}

@@ -1,0 +1,81 @@
+.story {
+  background: var(--paper);
+  text-align: center;
+}
+
+.date {
+  font: italic 1.15rem "Playfair Display", serif;
+  color: var(--rose-dark);
+}
+
+.story:before {
+  content: "❧";
+  position: absolute;
+  font: 4rem "Playfair Display", serif;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 4vw;
+  color: #c875922e;
+}
+
+.story:after {
+  content: "❧";
+  position: absolute;
+  font: 4rem "Playfair Display", serif;
+  top: 50%;
+  right: 4vw;
+  transform: translateY(-50%) scaleX(-1);
+  color: #c875922e;
+}
+
+.section.story {
+  background: #fffafc;
+}
+
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 460px;
+  margin: 30px auto 0;
+}
+
+.countdown-item {
+  padding: 18px 6px;
+  background: #fdf1f5;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.countdown-item b {
+  display: block;
+  font: 500 2rem "Playfair Display", serif;
+  font-variant-numeric: tabular-nums lining-nums;
+  color: var(--rose-dark);
+}
+
+.countdown-item small {
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.countdown-message {
+  margin: 26px auto 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+@media (max-width: 640px) {
+  .story:before {
+    font-size: 2.5rem;
+    top: 12%;
+    left: 7px;
+  }
+
+  .story:after {
+    font-size: 2.5rem;
+    top: 12%;
+    right: 7px;
+  }
+}

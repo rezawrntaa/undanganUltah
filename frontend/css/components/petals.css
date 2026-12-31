@@ -1,0 +1,9 @@
+.float-petal {
+  position: fixed;
+  top: -30px;
+  z-index: 2;
+  pointer-events: none;
+  color: #bd737d99;
+  text-shadow: 0 4px 10px #9d586322;
+  animation: petal-fall linear forwards;
+}

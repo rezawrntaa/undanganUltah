@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f3ee" />
+    <meta
+      name="description"
+      content="A little invitation to celebrate Reva Tri Amanda's 17th birthday."
+    />
+    <title>Reva's Seventeenth — You're Invited</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90' fill='%23a34468'%3E✿%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/base/base.css" />
+    <link rel="stylesheet" href="css/components/buttons.css" />
+    <link rel="stylesheet" href="css/components/section.css" />
+    <link rel="stylesheet" href="css/components/guest-gate.css" />
+    <link rel="stylesheet" href="css/components/music.css" />
+    <link rel="stylesheet" href="css/components/toast.css" />
+    <link rel="stylesheet" href="css/components/petals.css" />
+    <link rel="stylesheet" href="css/components/effects.css" />
+    <link rel="stylesheet" href="css/sections/cover.css" />
+    <link rel="stylesheet" href="css/sections/hero.css" />
+    <link rel="stylesheet" href="css/sections/story.css" />
+    <link rel="stylesheet" href="css/sections/dress-code.css" />
+    <link rel="stylesheet" href="css/sections/age.css" />
+    <link rel="stylesheet" href="css/sections/details.css" />
+    <link rel="stylesheet" href="css/sections/rsvp.css" />
+    <link rel="stylesheet" href="css/sections/closing.css" />
+    <link rel="stylesheet" href="css/base/animations.css" />
+
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+    <main>
+      <section class="opening" aria-label="Invitation cover">
+        <svg class="corner tl" viewBox="0 0 220 220" aria-hidden="true">
+          <g fill="none" stroke="#b8797e" stroke-width="1.2">
+            <path
+              d="M4 115C35 95 26 50 72 14M14 82C40 75 53 43 58 24M27 125C52 108 69 97 81 68M36 144C72 139 96 111 108 76M63 38c-18-3-23-19-18-29 15 4 22 13 18 29Zm20 31c-18-1-27-14-23-27 15 2 25 11 23 27Zm-42 9C22 73 18 60 25 50c14 6 19 17 16 28Zm42 36c-17-7-20-22-12-32 14 8 18 20 12 32Zm-29 20c-17-5-22-19-15-30 15 7 20 18 15 30Z"
+            />
+            <circle cx="15" cy="116" r="3" />
+            <circle cx="109" cy="74" r="3" />
+          </g>
+        </svg>
+        <svg class="corner br" viewBox="0 0 220 220" aria-hidden="true">
+          <g fill="none" stroke="#b8797e" stroke-width="1.2">
+            <path
+              d="M4 115C35 95 26 50 72 14M14 82C40 75 53 43 58 24M27 125C52 108 69 97 81 68M36 144C72 139 96 111 108 76M63 38c-18-3-23-19-18-29 15 4 22 13 18 29Zm20 31c-18-1-27-14-23-27 15 2 25 11 23 27Zm-42 9C22 73 18 60 25 50c14 6 19 17 16 28Zm42 36c-17-7-20-22-12-32 14 8 18 20 12 32Zm-29 20c-17-5-22-19-15-30 15 7 20 18 15 30Z"
+            />
+            <circle cx="15" cy="116" r="3" />
+            <circle cx="109" cy="74" r="3" />
+          </g>
+        </svg>
+        <span class="petal p1">✿</span><span class="petal p2">❀</span
+        ><span class="petal p3">✿</span><span class="petal p4">❀</span>
+        <div class="opening-inner">
+          <div class="flourish">❧ ✿ ❧</div>
+          <p class="eyebrow">A little celebration is coming</p>
+          <h1>You're<br />invited</h1>
+          <p class="intro">An evening of joy, flowers &amp; sweet memories</p>
+          <button class="open-btn" id="openButton">
+            Open your invitation&nbsp; →
+          </button>
+          <p class="tiny-note">A SPECIAL INVITATION FOR YOU</p>
+        </div>
+      </section>
+      <section class="invitation" id="invitation">
+        <header class="hero">
+          <div class="hero-content">
+            <p class="eyebrow">You are invited to celebrate</p>
+            <h2>Reva's<br />Sweet 17th</h2>
+            <p class="welcome">
+              Welcome to the birthday celebration of<br /><strong
+                >Reva Tri Amanda</strong
+              >
+            </p>
+            <p class="guest-name" id="guestGreeting" aria-live="polite"></p>
+            <button class="change-guest" id="changeGuest" type="button">
+              Change guest name</button
+            ><a class="scroll-cue" href="#welcome"
+              >Discover the invitation<span>⌄</span></a
+            >
+          </div>
+        </header>
+
+        <section class="section story" id="welcome">
+          <div class="section-inner">
+            <p class="eyebrow">With love &amp; happiness</p>
+            <h2 class="serif">A day to remember</h2>
+            <div class="divider">✿</div>
+            <p class="story-copy">
+              Seventeen is a beautiful beginning. Join us as we celebrate a
+              wonderful new chapter in Reva's life, surrounded by the people who
+              make every moment brighter. Your presence will make this day even
+              more special.
+            </p>
+            <div class="divider">❧</div>
+            <p class="date">Save the date · Details below</p>
+            <div class="countdown" id="countdown" role="timer" aria-label="Time until the celebration">
+              <div class="countdown-item"><b data-unit="days">0</b><small>Days</small></div>
+              <div class="countdown-item"><b data-unit="hours">0</b><small>Hours</small></div>
+              <div class="countdown-item"><b data-unit="minutes">0</b><small>Minutes</small></div>
+              <div class="countdown-item"><b data-unit="seconds">0</b><small>Seconds</small></div>
+            </div>
+            <p class="countdown-message" id="countdownMessage" hidden></p>
+          </div>
+        </section>
+
+        <section class="section dress-code" id="dress-code">
+          <div class="section-inner dress-layout">
+            <div class="dress-art">
+              <div class="dress-halo"></div>
+              <div class="dress-palette" id="dressPalette" role="group" aria-label="Choose your outfit color">
+                <button class="palette-item" type="button" data-color="pastel" aria-pressed="false">
+                  <span class="palette-dot pastel"></span><small>Pastel</small>
+                </button>
+                <button class="palette-item" type="button" data-color="baby-blue" aria-pressed="false">
+                  <span class="palette-dot baby-blue"></span><small>Baby blue</small>
+                </button>
+                <button class="palette-item" type="button" data-color="baby-yellow" aria-pressed="false">
+                  <span class="palette-dot baby-yellow"></span><small>Baby yellow</small>
+                </button>
+                <button class="palette-item" type="button" data-color="sage" aria-pressed="false">
+                  <span class="palette-dot sage"></span><small>Sage</small>
+                </button>
+                <button class="palette-item" type="button" data-color="baby-pink" aria-pressed="false">
+                  <span class="palette-dot baby-pink"></span><small>Baby pink</small>
+                </button>
+              </div>
+              <span class="dress-flower flower-one">✿</span
+              ><span class="dress-flower flower-two">❀</span
+              ><span class="dress-caption">Tap the color you will wear</span>
+            </div>
+            <div class="dress-copy">
+              <p class="eyebrow">A little style note</p>
+              <h2 class="serif">Dress<br />to celebrate</h2>
+              <div class="divider dress-divider">✿</div>
+              <p class="story-copy">
+                We invite you to wear a pastel outfit in one of these lovely
+                shades for Reva's special day. Choose the color that feels most
+                like you, and let's make the celebration look beautiful
+                together.
+              </p>
+              <div class="dress-chip">
+                <span class="color-dot" id="chosenDot"></span>
+                <span aria-live="polite">
+                  <b id="chosenTitle">Our dress code</b>
+                  <small id="chosenNote">Soft pastels · Your choice</small>
+                </span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section age-section">
+          <div class="section-inner age-content">
+            <p class="eyebrow">A lovely new chapter</p>
+            <h2 class="serif">Chapter Seventeen</h2>
+            <div class="age-seal">
+              <div>
+                <div class="age-number">17</div>
+                <div class="age-label">years of wonder</div>
+              </div>
+            </div>
+            <p class="age-caption">Seventeen looks beautiful on you, Reva.</p>
+
+            <div class="cake" id="cake">
+              <div class="candles">
+                <button class="candle" type="button" aria-label="Blow out candle 1"><i class="flame"></i>1</button>
+                <button class="candle" type="button" aria-label="Blow out candle 7"><i class="flame"></i>7</button>
+              </div>
+              <div class="cake-tier cake-top"></div>
+              <div class="cake-tier cake-bottom"></div>
+              <div class="cake-plate"></div>
+            </div>
+            <p class="cake-message" id="cakeMessage" aria-live="polite">Make a wish for Reva, then tap the candles</p>
+            <button class="text-btn" id="relightButton" type="button" hidden>Light them again</button>
+          </div>
+        </section>
+
+        <section class="section details">
+          <div class="section-inner center">
+            <p class="eyebrow">Let's celebrate together</p>
+            <h2 class="serif">The celebration</h2>
+            <p class="story-copy">
+              We would love to celebrate this special day with you.
+            </p>
+            <div class="details-grid">
+              <article class="detail-card">
+                <div class="detail-icon">✧</div>
+                <p class="eyebrow">When</p>
+                <h3>Celebration Date</h3>
+                <p>
+                  <strong>Tuesday, December 22, 2026</strong><br />13:00 until
+                  the celebration ends
+                </p>
+                <button class="map-link" id="calendarButton" type="button">Add to calendar&nbsp; +</button>
+              </article>
+              <article class="detail-card">
+                <div class="detail-icon">⌖</div>
+                <p class="eyebrow">Where</p>
+                <h3>Reva's House</h3>
+                <p id="eventAddress">
+                  Jl. Kop UD Sjaring No.86, Talang Bakung,<br />Paal Merah, Kec.
+                  Jambi Sel.,<br />Kota Jambi, Jambi 36139
+                </p>
+                <a
+                  class="map-link"
+                  href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20Kop%20UD%20Sjaring%20No.86%2C%20Talang%20Bakung%2C%20Paal%20Merah%2C%20Kota%20Jambi%2C%20Jambi%2036139"
+                  target="_blank"
+                  rel="noopener"
+                  >View on Google Maps&nbsp; ↗</a
+                >
+                <button class="map-link" id="copyAddress" type="button">Copy address</button>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section rsvp" id="rsvp">
+          <div class="section-inner center">
+            <p class="eyebrow">Will you be there?</p>
+            <h2 class="serif">RSVP &amp; wishes</h2>
+            <p class="story-copy">Let us know if you can come, and leave a little wish for Reva.</p>
+
+            <div class="rsvp-layout">
+              <form class="rsvp-form" id="rsvpForm">
+                <label for="rsvpName">Your name</label>
+                <input id="rsvpName" name="name" type="text" autocomplete="name" maxlength="60" required />
+
+                <fieldset>
+                  <legend>Can you come?</legend>
+                  <div class="choices">
+                    <label><input type="radio" name="attendance" value="yes" required /><span>Yes, of course</span></label>
+                    <label><input type="radio" name="attendance" value="maybe" /><span>Maybe</span></label>
+                    <label><input type="radio" name="attendance" value="no" /><span>Sorry, I can't</span></label>
+                  </div>
+                </fieldset>
+
+                <div class="guest-count" id="guestCount">
+                  <span id="guestCountLabel">Number of people</span>
+                  <div class="stepper" role="group" aria-labelledby="guestCountLabel">
+                    <button type="button" data-step="-1" aria-label="Fewer people">−</button>
+                    <output id="guestTotal">1</output>
+                    <button type="button" data-step="1" aria-label="More people">+</button>
+                  </div>
+                </div>
+
+                <label for="rsvpMessage">A wish for Reva <small>(optional, shown to other guests)</small></label>
+                <textarea id="rsvpMessage" name="message" rows="4" maxlength="300"></textarea>
+                <p class="char-count"><span id="messageLength">0</span>/300</p>
+
+                <button class="primary-btn" type="submit">Send RSVP</button>
+                <p class="form-status" id="rsvpStatus" role="status"></p>
+              </form>
+
+              <div class="wishes">
+                <h3 class="serif">Wishes for Reva</h3>
+                <p class="wishes-note" id="wishesNote">Loading wishes…</p>
+                <ul class="wishes-list" id="wishesList"></ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="closing">
+          <div class="closing-flower">✿</div>
+          <p class="eyebrow">Can't wait to see you</p>
+          <h2 class="serif">Let's make<br />memories together</h2>
+          <p>With love, Reva &amp; family</p>
+        </section>
+        <footer class="footer">MADE WITH LOVE FOR REVA'S 17TH BIRTHDAY</footer>
+      </section>
+    </main>
+    <div class="music" aria-label="Music player">
+      <button id="musicButton" aria-label="Play music" title="Play music">
+        ▶
+      </button>
+      <div class="music-label">
+        Portrait in Ivory<small id="musicStatus">Tap to play</small>
+      </div>
+      <audio
+        id="partyMusic"
+        loop
+        preload="none"
+        src="assets/audio/Portrait_in_Ivory.mp3"
+      ></audio>
+    </div>
+    <div
+      class="guest-gate"
+      id="guestGate"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="gateTitle"
+    >
+      <div class="gate-card">
+        <button class="gate-close" id="closeGate" aria-label="Close">×</button>
+        <p class="eyebrow">A personal invitation</p>
+        <h2 id="gateTitle">Who are we welcoming?</h2>
+        <p>Please enter your name to open your invitation.</p>
+        <form id="guestForm">
+          <label for="guestName">Your name</label
+          ><input
+            id="guestName"
+            name="guestName"
+            type="text"
+            placeholder="Input your name"
+            autocomplete="name"
+            required
+            maxlength="60"
+          /><button class="primary-btn" type="submit">
+            Continue to invitation&nbsp; →
+          </button>
+        </form>
+      </div>
+    </div>
+    <div class="toast" id="toast" role="status"></div>
+  </body>
+</html>

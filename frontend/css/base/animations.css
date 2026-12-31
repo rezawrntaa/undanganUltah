@@ -1,0 +1,176 @@
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes orbit {
+  to {
+    rotate: 360deg;
+  }
+}
+
+@keyframes breathe {
+  50% {
+    scale: 1.25;
+    opacity: 0.55;
+  }
+}
+
+@keyframes cover-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes flourish-in {
+  from {
+    opacity: 0;
+    letter-spacing: 0.8em;
+  }
+  to {
+    opacity: 1;
+    letter-spacing: 0.2em;
+  }
+}
+
+@keyframes corner-in {
+  from {
+    opacity: 0;
+    scale: 0.8;
+  }
+  to {
+    opacity: 0.78;
+    scale: 1;
+  }
+}
+
+@keyframes petal-drift {
+  0%, 100% {
+    translate: 0 0;
+    rotate: -8deg;
+  }
+  50% {
+    translate: 13px -21px;
+    rotate: 14deg;
+  }
+}
+
+@keyframes button-shine {
+  0%, 35% {
+    left: -45%;
+  }
+  65%, 100% {
+    left: 130%;
+  }
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bob {
+  50% {
+    transform: translateY(5px);
+  }
+}
+
+@keyframes soft-glow {
+  50% {
+    filter: drop-shadow(0 0 8px #b85e7044);
+  }
+}
+
+@keyframes seal-arrive {
+  from {
+    opacity: 0;
+    transform: scale(0.8) rotate(7deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+}
+
+@keyframes number-glow {
+  50% {
+    text-shadow: 0 0 26px #b85e7030;
+  }
+}
+
+@keyframes music-pulse {
+  50% {
+    box-shadow: 0 0 0 8px #b85e7025;
+  }
+}
+
+@keyframes cover-away {
+  to {
+    opacity: 0;
+    transform: scale(1.06);
+    filter: blur(8px);
+  }
+}
+
+@keyframes petal-fall {
+  to {
+    transform: translate(var(--sway), 110vh) rotate(520deg);
+    opacity: 0;
+  }
+}
+
+@keyframes flicker {
+  from {
+    transform: rotate(-3deg) scaleY(0.94);
+  }
+  to {
+    transform: rotate(3deg) scaleY(1.06);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .opening:before,
+  .opening:after,
+  .opening-inner,
+  .corner,
+  .petal,
+  .flourish,
+  .hero-content > *,
+  .scroll-cue,
+  .divider,
+  .age-seal,
+  .age-number,
+  .closing-flower,
+  .float-petal {
+    animation: none !important;
+  }
+
+  .section.reveal-ready > * {
+    opacity: 1;
+    transform: none;
+  }
+}

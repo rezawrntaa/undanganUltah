@@ -1,0 +1,64 @@
+.closing {
+  color: white;
+  text-align: center;
+  padding: 90px 24px;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 120%, #bd7590, #70445d 68%);
+}
+
+.closing p {
+  color: #e8d9dc;
+}
+
+.closing h2 {
+  font-size: clamp(2.5rem, 7vw, 4.5rem);
+  margin: 18px auto;
+}
+
+.closing .eyebrow {
+  color: #f4cbd8;
+}
+
+.closing-flower {
+  font-size: 2rem;
+  color: #d39ba4;
+  animation: soft-glow 3s infinite;
+}
+
+.footer {
+  padding: 20px;
+  text-align: center;
+  background: #30252b;
+  color: #c8b8bc;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+}
+
+.closing:before {
+  content: "✿";
+  position: absolute;
+  color: #ffffff0d;
+  font-size: 18rem;
+  line-height: 1;
+  animation: petal-drift 14s ease-in-out infinite;
+  left: -80px;
+  top: -90px;
+}
+
+.closing:after {
+  content: "✿";
+  position: absolute;
+  color: #ffffff0d;
+  font-size: 18rem;
+  line-height: 1;
+  animation: petal-drift 14s ease-in-out infinite;
+  right: -70px;
+  bottom: -130px;
+  animation-delay: -5s;
+}
+
+.closing > * {
+  position: relative;
+  z-index: 1;
+}

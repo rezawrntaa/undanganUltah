@@ -1,0 +1,202 @@
+.rsvp {
+  background: linear-gradient(135deg, #fffafd, #f8e8ee);
+}
+
+.rsvp-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: clamp(28px, 5vw, 60px);
+  margin-top: 44px;
+  text-align: left;
+}
+
+.rsvp-form {
+  padding: 32px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+
+.rsvp-form > label,
+.rsvp-form legend,
+.guest-count > span {
+  display: block;
+  padding: 0;
+  margin-bottom: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.rsvp-form label small {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.rsvp-form input[type="text"],
+.rsvp-form textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #dcc3ce;
+  border-radius: 2px;
+  background: #fff;
+  color: var(--ink);
+}
+
+.rsvp-form textarea {
+  display: block;
+  resize: vertical;
+}
+
+.rsvp-form fieldset {
+  margin: 22px 0;
+  padding: 0;
+  border: 0;
+}
+
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.choices label {
+  position: relative;
+  cursor: pointer;
+}
+
+.choices input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.choices span {
+  display: block;
+  padding: 10px 16px;
+  border: 1px solid #dcc3ce;
+  border-radius: 100px;
+  background: #fff;
+  font-size: 0.85rem;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.choices input:checked + span {
+  border-color: var(--rose-dark);
+  background: var(--rose-dark);
+  color: #fff;
+}
+
+.choices input:focus-visible + span {
+  outline: 2px solid var(--rose);
+  outline-offset: 3px;
+}
+
+.guest-count {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.guest-count > span {
+  margin: 0;
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.stepper button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #dcc3ce;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--rose-dark);
+}
+
+.stepper button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.stepper output {
+  min-width: 32px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.char-count {
+  margin: 6px 0 18px;
+  text-align: right;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.form-status {
+  margin: 14px 0 0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.form-status:empty {
+  display: none;
+}
+
+.form-status.error {
+  color: #a3243b;
+}
+
+.wishes h3 {
+  margin: 0 0 14px;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.wishes-note {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.wishes-list {
+  display: grid;
+  gap: 12px;
+  max-height: 520px;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.wish {
+  padding: 18px 20px;
+  background: var(--wish-color, #fff);
+  border-radius: 14px;
+  overflow-wrap: anywhere;
+}
+
+.wish p {
+  margin: 0 0 8px;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+.wish b {
+  font-size: 0.82rem;
+}
+
+@media (max-width: 760px) {
+  .rsvp-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rsvp-form {
+    padding: 26px 20px;
+  }
+}
